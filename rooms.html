@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Номера — Aurum Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">AURUM<span>·</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html#about">О нас</a>
+        <a href="rooms.html" class="active">Номера</a>
+        <a href="index.html#gallery">Галерея</a>
+        <a href="booking.html" class="nav__cta">Забронировать</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="section__eyebrow">Номера</p>
+      <h1 class="section__title">Выберите своё<br>пространство</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Фильтры -->
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="standard">Standard</button>
+        <button class="filter" data-filter="deluxe">Deluxe</button>
+        <button class="filter" data-filter="suite">Suite</button>
+      </div>
+
+      <div class="room-list" id="roomList">
+        <article class="room" data-category="standard">
+          <div class="room__img" style="background-image:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900&q=80')"></div>
+          <div class="room__body">
+            <h2>Standard</h2>
+            <p>18 м² · двуспальная кровать · вид во двор</p>
+            <p class="room__price">9 500 ₽ / ночь</p>
+            <a href="booking.html" class="btn btn--gold">Забронировать</a>
+          </div>
+        </article>
+
+        <article class="room" data-category="deluxe">
+          <div class="room__img" style="background-image:url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900&q=80')"></div>
+          <div class="room__body">
+            <h2>Deluxe</h2>
+            <p>26 м² · king-size · вид на канал</p>
+            <p class="room__price">14 000 ₽ / ночь</p>
+            <a href="booking.html" class="btn btn--gold">Забронировать</a>
+          </div>
+        </article>
+
+        <article class="room" data-category="suite">
+          <div class="room__img" style="background-image:url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80')"></div>
+          <div class="room__body">
+            <h2>Suite</h2>
+            <p>42 м² · гостиная · терраса · ванна у окна</p>
+            <p class="room__price">22 000 ₽ / ночь</p>
+            <a href="booking.html" class="btn btn--gold">Забронировать</a>
+          </div>
+        </article>
+
+        <article class="room" data-category="deluxe">
+          <div class="room__img" style="background-image:url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=900&q=80')"></div>
+          <div class="room__body">
+            <h2>Deluxe Twin</h2>
+            <p>26 м² · две кровати · балкон</p>
+            <p class="room__price">14 500 ₽ / ночь</p>
+            <a href="booking.html" class="btn btn--gold">Забронировать</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a href="index.html" class="logo">AURUM<span>·</span></a><p>Набережная реки Мойки, 12<br>Санкт-Петербург</p></div>
+      <div><p class="footer__label">Контакты</p><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:stay@aurum.hotel">stay@aurum.hotel</a></div>
+      <div><p class="footer__label">Навигация</p><a href="rooms.html">Номера</a><a href="booking.html">Бронирование</a></div>
+    </div>
+    <p class="footer__copy">© 2026 Aurum Hotel. Курсовой проект.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

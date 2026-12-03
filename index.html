@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurum Hotel — тихая роскошь</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">AURUM<span>·</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">О нас</a>
+        <a href="#rooms">Номера</a>
+        <a href="#gallery">Галерея</a>
+        <a href="booking.html" class="nav__cta">Забронировать</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <p class="hero__eyebrow">Санкт-Петербург · с 1924 года</p>
+      <h1 class="hero__title">Тихая роскошь<br>в центре города</h1>
+      <p class="hero__text">Двадцать четыре номера, где каждая деталь продумана.</p>
+      <a href="booking.html" class="btn btn--gold">Забронировать номер</a>
+    </div>
+    <div class="hero__scroll">Прокрутите вниз ↓</div>
+  </section>
+
+  <!-- О нас -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="about__text reveal">
+        <p class="section__eyebrow">01 — О нас</p>
+        <h2 class="section__title">Отель, в котором<br>хочется остаться</h2>
+        <p>Мы находимся в историческом здании на набережной. Минималистичные интерьеры, натуральные материалы и свет, который меняется в течение дня.</p>
+        <p>Никакого шума, никакой суеты — только вы, город и завтрак на террасе.</p>
+      </div>
+      <div class="about__stats reveal">
+        <div class="stat"><span class="stat__num">24</span><span class="stat__label">номера</span></div>
+        <div class="stat"><span class="stat__num">100</span><span class="stat__label">лет истории</span></div>
+        <div class="stat"><span class="stat__num">4.9</span><span class="stat__label">рейтинг гостей</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Номера (превью) -->
+  <section class="section section--dark" id="rooms">
+    <div class="container">
+      <p class="section__eyebrow">02 — Номера</p>
+      <h2 class="section__title reveal">Пространство для отдыха</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80')"></div>
+          <div class="card__body">
+            <h3>Standard</h3>
+            <p>От 9 500 ₽ / ночь</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80')"></div>
+          <div class="card__body">
+            <h3>Deluxe</h3>
+            <p>От 14 000 ₽ / ночь</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80')"></div>
+          <div class="card__body">
+            <h3>Suite</h3>
+            <p>От 22 000 ₽ / ночь</p>
+          </div>
+        </article>
+      </div>
+      <a href="rooms.html" class="btn btn--ghost">Все номера →</a>
+    </div>
+  </section>
+
+  <!-- Галерея -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <p class="section__eyebrow">03 — Галерея</p>
+      <h2 class="section__title reveal">Атмосфера</h2>
+      <div class="gallery" id="gallery">
+        <div class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&q=80')"></div>
+        <div class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80')"></div>
+        <div class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80')"></div>
+        <div class="gallery__item reveal" style="background-image:url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80')"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="section section--dark" id="reviews">
+    <div class="container">
+      <p class="section__eyebrow">04 — Отзывы</p>
+      <h2 class="section__title reveal">Что говорят гости</h2>
+      <div class="reviews">
+        <blockquote class="review reveal">
+          <p>«Тишина, свет и безупречный сервис. Вернусь обязательно.»</p>
+          <footer>— Анна, Москва</footer>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Лучший завтрак в моей жизни. И вид на канал.»</p>
+          <footer>— Марк, Берлин</footer>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Каждая деталь на своём месте. Ничего лишнего.»</p>
+          <footer>— Ольга, Казань</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="index.html" class="logo">AURUM<span>·</span></a>
+        <p>Набережная реки Мойки, 12<br>Санкт-Петербург</p>
+      </div>
+      <div>
+        <p class="footer__label">Контакты</p>
+        <a href="tel:+78120000000">+7 (812) 000-00-00</a>
+        <a href="mailto:stay@aurum.hotel">stay@aurum.hotel</a>
+      </div>
+      <div>
+        <p class="footer__label">Навигация</p>
+        <a href="rooms.html">Номера</a>
+        <a href="booking.html">Бронирование</a>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Aurum Hotel. Курсовой проект.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

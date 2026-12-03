@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — Aurum Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">AURUM<span>·</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html#about">О нас</a>
+        <a href="rooms.html">Номера</a>
+        <a href="index.html#gallery">Галерея</a>
+        <a href="booking.html" class="nav__cta active">Забронировать</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="section__eyebrow">Бронирование</p>
+      <h1 class="section__title">Забронируйте<br>свой отдых</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container booking">
+      <form class="form" id="bookingForm" novalidate>
+        <div class="form__row">
+          <label class="field">
+            <span>Имя</span>
+            <input type="text" name="name" id="name" placeholder="Анна Иванова" required>
+            <small class="error" data-for="name"></small>
+          </label>
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" id="phone" placeholder="+7 (___) ___-__-__" required>
+            <small class="error" data-for="phone"></small>
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Заезд</span>
+            <input type="date" name="checkin" id="checkin" required>
+            <small class="error" data-for="checkin"></small>
+          </label>
+          <label class="field">
+            <span>Выезд</span>
+            <input type="date" name="checkout" id="checkout" required>
+            <small class="error" data-for="checkout"></small>
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Тип номера</span>
+            <select name="room" id="room" required>
+              <option value="">Выберите номер</option>
+              <option value="standard">Standard — 9 500 ₽</option>
+              <option value="deluxe">Deluxe — 14 000 ₽</option>
+              <option value="suite">Suite — 22 000 ₽</option>
+            </select>
+            <small class="error" data-for="room"></small>
+          </label>
+          <label class="field">
+            <span>Гостей</span>
+            <input type="number" name="guests" id="guests" min="1" max="4" value="2" required>
+            <small class="error" data-for="guests"></small>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Пожелания</span>
+          <textarea name="notes" rows="3" placeholder="Ранний заезд, детская кроватка…"></textarea>
+        </label>
+
+        <button type="submit" class="btn btn--gold btn--full">Отправить заявку</button>
+      </form>
+
+      <!-- Итоговая панель -->
+      <aside class="summary" id="summary">
+        <p class="summary__label">Ваша бронь</p>
+        <ul class="summary__list">
+          <li><span>Номер</span><b id="sumRoom">—</b></li>
+          <li><span>Заезд</span><b id="sumIn">—</b></li>
+          <li><span>Выезд</span><b id="sumOut">—</b></li>
+          <li><span>Ночей</span><b id="sumNights">—</b></li>
+          <li class="summary__total"><span>Итого</span><b id="sumTotal">—</b></li>
+        </ul>
+        <p class="summary__note">Оплата при заезде. Отмена бесплатно за 48 часов.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Модалка успеха -->
+  <div class="modal" id="modal">
+    <div class="modal__box">
+      <h2>Спасибо!</h2>
+      <p>Заявка отправлена. Мы свяжемся с вами в течение 15 минут.</p>
+      <button class="btn btn--gold" id="modalClose">Закрыть</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a href="index.html" class="logo">AURUM<span>·</span></a><p>Набережная реки Мойки, 12<br>Санкт-Петербург</p></div>
+      <div><p class="footer__label">Контакты</p><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:stay@aurum.hotel">stay@aurum.hotel</a></div>
+      <div><p class="footer__label">Навигация</p><a href="rooms.html">Номера</a><a href="booking.html">Бронирование</a></div>
+    </div>
+    <p class="footer__copy">© 2026 Aurum Hotel. Курсовой проект.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

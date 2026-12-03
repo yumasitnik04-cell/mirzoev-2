@@ -1,0 +1,73 @@
+/* ============================================================
+   Aurum Hotel — responsive.css
+   Адаптивность: планшеты и мобильные
+   ============================================================ */
+
+/* ===== Планшеты (до 992px) ===== */
+@media (max-width: 992px) {
+  .section { padding: 100px 0; }
+
+  .about { grid-template-columns: 1fr; gap: 48px; }
+  .about__stats { flex-direction: row; padding-top: 0; gap: 32px; flex-wrap: wrap; }
+  .stat { flex: 1; min-width: 120px; }
+
+  .cards { grid-template-columns: 1fr 1fr; }
+  .reviews { grid-template-columns: 1fr; gap: 32px; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+
+  .room { grid-template-columns: 1fr; gap: 24px; }
+  .room__img { height: 260px; }
+
+  .booking { grid-template-columns: 1fr; gap: 48px; }
+  .summary { position: static; }
+
+  .footer__inner { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== Мобильные (до 640px) ===== */
+@media (max-width: 640px) {
+  .container { padding: 0 20px; }
+  .section { padding: 72px 0; }
+  .page-head { padding: 140px 0 48px; }
+
+  /* Бургер-меню */
+  .burger { display: flex; }
+  .nav {
+    position: fixed;
+    top: 0; right: 0;
+    height: 100vh;
+    width: 78%;
+    max-width: 320px;
+    background: var(--bg);
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+    transform: translateX(100%);
+    transition: transform .45s cubic-bezier(.25,.46,.45,.94);
+    box-shadow: -20px 0 60px rgba(0,0,0,.08);
+    padding: 40px;
+  }
+  .nav.open { transform: translateX(0); }
+  .nav a { font-size: 16px; }
+  .nav__cta { padding: 16px 32px; }
+
+  .header.scrolled { padding: 12px 0; }
+
+  /* Hero */
+  .hero__title { font-size: clamp(36px, 11vw, 56px); }
+  .hero__text { font-size: 16px; }
+  .hero__scroll { display: none; }
+
+  /* Сетки */
+  .cards { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .form__row { grid-template-columns: 1fr; gap: 20px; }
+  .about__stats { gap: 20px; }
+  .stat__num { font-size: 40px; }
+
+  .summary { padding: 28px; }
+  .modal__box { padding: 40px 28px; }
+
+  .footer__inner { grid-template-columns: 1fr; gap: 32px; }
+  .footer { padding: 56px 0 24px; }
+}
